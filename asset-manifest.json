@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/catan-client/static/css/main.a9bcf1ab.css",
+    "main.js": "/catan-client/static/js/main.4a9befcb.js",
+    "index.html": "/catan-client/index.html",
+    "main.a9bcf1ab.css.map": "/catan-client/static/css/main.a9bcf1ab.css.map",
+    "main.4a9befcb.js.map": "/catan-client/static/js/main.4a9befcb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a9bcf1ab.css",
+    "static/js/main.4a9befcb.js"
+  ]
+}
